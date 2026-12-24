@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <title>رحلة إنقاذ محطة المعرفة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">π</div>
+        <div>
+          <h1>رحلة إنقاذ محطة المعرفة</h1>
+          <p>مغامرة رياضيات · الصف الثالث الإعدادي</p>
+        </div>
+      </div>
+      <div class="hud">
+        <span class="hud-chip"><span>المستوى</span><strong id="level">1</strong></span>
+        <span class="hud-chip"><span>النقاط</span><strong id="score">0</strong></span>
+        <span class="hearts" id="hearts" aria-label="المحاولات">♥ ♥ ♥</span>
+      </div>
+    </header>
+
+    <section class="progress-wrap" aria-label="التقدم في المهمة">
+      <span class="route-label">مسار الإنقاذ</span>
+      <div class="progress">
+        <div id="progressFill"></div>
+        <span class="track-ship" id="trackShip" aria-hidden="true">🚀</span>
+      </div>
+      <span id="progressText">السؤال 1 من 12</span>
+    </section>
+
+    <section class="units" aria-label="وحدات المنهج">
+      <div class="units-heading">
+        <strong>مسارات المنهج الكامل</strong>
+        <span>اختر مساراً من وحدات المنهج</span>
+      </div>
+      <nav class="unit-grid" id="units" aria-label="اختيار الوحدة"></nav>
+    </section>
+
+    <section class="game-card" id="gameCard">
+      <div class="topic-row">
+        <span class="topic" id="topic">الجبر</span>
+        <span class="streak" id="streak">سلسلة صحيحة: 0</span>
+      </div>
+
+      <div class="mission-banner">
+        <div class="ship-icon" aria-hidden="true">🚀</div>
+        <div class="mission-copy">
+          <strong id="missionTitle">مهمة الوحدة</strong>
+          <span id="missionText" aria-live="polite">حل الشفرات لتشغيل المحركات والوصول إلى المحطة.</span>
+        </div>
+        <div class="crystal" aria-label="بلورات الطاقة">✦ <strong id="crystals">0</strong></div>
+      </div>
+
+      <div class="challenge">
+        <div class="number-badge" id="numberBadge">A</div>
+        <h2 id="question">اختر الإجابة الصحيحة</h2>
+        <div class="hint-row">
+          <button type="button" class="hint-toggle" id="hintToggle">◈ تلميح</button>
+          <p id="hint" hidden></p>
+        </div>
+      </div>
+
+      <div class="answers" id="answers"></div>
+      <button class="next" id="next" disabled>السؤال التالي ←</button>
+    </section>
+
+    <aside class="side-card" id="sideCard">
+      <div class="planet" aria-hidden="true"><div class="orbit"></div><span>∑</span></div>
+      <h3 id="sideTitle">انطلق في المهمة</h3>
+      <p id="sideText">افتح بوابة الأعداد بتحديد المجموعات والجذور بدقة.</p>
+      <div class="stats">
+        <div><strong id="correctCount">0</strong><span>إجابة صحيحة</span></div>
+        <div><strong id="accuracy">0%</strong><span>الدقة</span></div>
+      </div>
+    </aside>
+  </main>
+
+  <div class="end-modal" id="endModal" hidden>
+    <div class="end-card">
+      <div class="trophy" aria-hidden="true">★</div>
+      <h2 id="endTitle">اكتملت المهمة!</h2>
+      <p id="endText"></p>
+      <div class="end-actions">
+        <button id="chooseUnit" class="secondary">اختيار وحدة أخرى</button>
+        <button id="again">أعد الوحدة</button>
+      </div>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

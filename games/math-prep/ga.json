@@ -1,0 +1,61 @@
+{
+  "id": "math-prep",
+  "title": "رحلة إنقاذ محطة المعرفة",
+  "titleAr": "رحلة إنقاذ محطة المعرفة",
+  "contributors": [
+    {
+      "name": "Moaz01123"
+    }
+  ],
+  "license": {
+    "code": "MIT",
+    "file": "LICENSE"
+  },
+  "contentRating": "everyone",
+  "original": true,
+  "cover": "game/assets/cover.png",
+  "domain": "Grade 3 preparatory mathematics",
+  "domainAr": "رياضيات الصف الثالث الإعدادي",
+  "tagline": "مغامرة رياضيات شاملة للصف الثالث الإعدادي: أصلح خريطة العلاقات، وحل شفرات الإحصاء، وابنِ الجسور والمسارات بحسابات المنهج.",
+  "genre": {
+    "ar": "مغامرة فضائية تعليمية",
+    "en": "Educational space adventure"
+  },
+  "minutes": 8,
+  "engine": "2d",
+  "entry": "game/index.html",
+  "version": "1.0.0",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "platforms": ["desktop", "phone"],
+  "orientation": "any",
+  "i18n": {
+    "locales": ["ar"],
+    "default": "ar",
+    "dir": "game/i18n"
+  },
+  "play": {
+    "mode": "open",
+    "steps": [
+      {
+        "click": "#answers button:nth-child(3)",
+        "expect": "سلسلة صحيحة: 1"
+      },
+      {
+        "click": "#next",
+        "expect": "التحدي 2 من 7"
+      },
+      {
+        "click": "#units button:nth-child(3)",
+        "expect": "الوسط الحسابي"
+      },
+      {
+        "click": "#answers button:nth-child(2)",
+        "expect": "سلسلة صحيحة: 1"
+      }
+    ]
+  },
+  "knowledgeGoal": "Apply Grade 3 preparatory mathematics, including real numbers, relations and functions, statistics, similarity, circle geometry, analytical geometry, and trigonometry, to complete a sequence of rescue missions."
+}
