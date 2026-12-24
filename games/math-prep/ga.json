@@ -16,7 +16,7 @@
   "cover": "game/assets/cover.png",
   "domain": "Grade 3 preparatory mathematics",
   "domainAr": "رياضيات الصف الثالث الإعدادي",
-  "tagline": "مغامرة رياضيات للترم الأول: أصلح خريطة العلاقات، وحل شفرات الإحصاء، وابنِ الجسر، ووجّه سفينة الإنقاذ بحساب المثلثات.",
+  "tagline": "مغامرة رياضيات شاملة للصف الثالث الإعدادي: أصلح خريطة العلاقات، وحل شفرات الإحصاء، وابنِ الجسور والمسارات بحسابات المنهج.",
   "genre": {
     "ar": "مغامرة فضائية تعليمية",
     "en": "Educational space adventure"
@@ -40,15 +40,15 @@
     "mode": "open",
     "steps": [
       {
-        "click": "#answers button:nth-child(2)",
+        "click": "#answers button:nth-child(3)",
         "expect": "سلسلة صحيحة: 1"
       },
       {
         "click": "#next",
-        "expect": "التحدي 2 من 9"
+        "expect": "التحدي 2 من 7"
       },
       {
-        "click": "#units button:nth-child(2)",
+        "click": "#units button:nth-child(3)",
         "expect": "الوسط الحسابي"
       },
       {
@@ -57,5 +57,5 @@
       }
     ]
   },
-  "knowledgeGoal": "Apply Grade 3 preparatory mathematics from the first-term relations and functions, statistics, similarity and geometry, and trigonometry units to complete a sequence of repair missions."
+  "knowledgeGoal": "Apply Grade 3 preparatory mathematics, including real numbers, relations and functions, statistics, similarity, circle geometry, analytical geometry, and trigonometry, to complete a sequence of rescue missions."
 }

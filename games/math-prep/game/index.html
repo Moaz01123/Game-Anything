@@ -13,7 +13,7 @@
         <div class="logo" aria-hidden="true">π</div>
         <div>
           <h1>رحلة إنقاذ محطة المعرفة</h1>
-          <p>الصف الثالث الإعدادي · الترم الأول</p>
+          <p>مغامرة رياضيات · الصف الثالث الإعدادي</p>
         </div>
       </div>
       <div class="hud">
@@ -24,6 +24,7 @@
     </header>
 
     <section class="progress-wrap" aria-label="التقدم في المهمة">
+      <span class="route-label">مسار الإنقاذ</span>
       <div class="progress">
         <div id="progressFill"></div>
         <span class="track-ship" id="trackShip" aria-hidden="true">🚀</span>
@@ -31,10 +32,10 @@
       <span id="progressText">السؤال 1 من 12</span>
     </section>
 
-    <section class="units" aria-label="وحدات الترم الأول">
+    <section class="units" aria-label="وحدات المنهج">
       <div class="units-heading">
-        <strong>وحدات الترم الأول</strong>
-        <span>اختر وحدة لبدء التدريب الشامل</span>
+        <strong>مسارات المنهج الكامل</strong>
+        <span>اختر مساراً من وحدات المنهج</span>
       </div>
       <nav class="unit-grid" id="units" aria-label="اختيار الوحدة"></nav>
     </section>
@@ -57,7 +58,10 @@
       <div class="challenge">
         <div class="number-badge" id="numberBadge">A</div>
         <h2 id="question">اختر الإجابة الصحيحة</h2>
-        <p id="hint"></p>
+        <div class="hint-row">
+          <button type="button" class="hint-toggle" id="hintToggle">◈ تلميح</button>
+          <p id="hint" hidden></p>
+        </div>
       </div>
 
       <div class="answers" id="answers"></div>
@@ -67,7 +71,7 @@
     <aside class="side-card" id="sideCard">
       <div class="planet" aria-hidden="true"><div class="orbit"></div><span>∑</span></div>
       <h3 id="sideTitle">انطلق في المهمة</h3>
-      <p id="sideText">أصلح خريطة الإحداثيات بفتح شفرات العلاقات والدوال.</p>
+      <p id="sideText">افتح بوابة الأعداد بتحديد المجموعات والجذور بدقة.</p>
       <div class="stats">
         <div><strong id="correctCount">0</strong><span>إجابة صحيحة</span></div>
         <div><strong id="accuracy">0%</strong><span>الدقة</span></div>
