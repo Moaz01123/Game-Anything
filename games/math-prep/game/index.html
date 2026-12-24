@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
-  <title>مراجعة الرياضيات الشاملة</title>
+  <title>رحلة إنقاذ محطة المعرفة</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,7 +12,7 @@
       <div class="brand">
         <div class="logo" aria-hidden="true">π</div>
         <div>
-          <h1>مراجعة الرياضيات الشاملة</h1>
+          <h1>رحلة إنقاذ محطة المعرفة</h1>
           <p>الصف الثالث الإعدادي · الترم الأول</p>
         </div>
       </div>
@@ -23,8 +23,11 @@
       </div>
     </header>
 
-    <section class="progress-wrap" aria-label="التقدم">
-      <div class="progress"><div id="progress"></div></div>
+    <section class="progress-wrap" aria-label="التقدم في المهمة">
+      <div class="progress">
+        <div id="progressFill"></div>
+        <span class="track-ship" id="trackShip" aria-hidden="true">🚀</span>
+      </div>
       <span id="progressText">السؤال 1 من 12</span>
     </section>
 
@@ -42,6 +45,15 @@
         <span class="streak" id="streak">سلسلة صحيحة: 0</span>
       </div>
 
+      <div class="mission-banner">
+        <div class="ship-icon" aria-hidden="true">🚀</div>
+        <div class="mission-copy">
+          <strong id="missionTitle">مهمة الوحدة</strong>
+          <span id="missionText" aria-live="polite">حل الشفرات لتشغيل المحركات والوصول إلى المحطة.</span>
+        </div>
+        <div class="crystal" aria-label="بلورات الطاقة">✦ <strong id="crystals">0</strong></div>
+      </div>
+
       <div class="challenge">
         <div class="number-badge" id="numberBadge">A</div>
         <h2 id="question">اختر الإجابة الصحيحة</h2>
@@ -54,8 +66,8 @@
 
     <aside class="side-card" id="sideCard">
       <div class="planet" aria-hidden="true"><div class="orbit"></div><span>∑</span></div>
-      <h3 id="sideTitle">جاهز للمهمة؟</h3>
-      <p id="sideText">أجب عن التحديات لتفعيل المفاعل وحلّ المعادلات المعقدة.</p>
+      <h3 id="sideTitle">انطلق في المهمة</h3>
+      <p id="sideText">أصلح خريطة الإحداثيات بفتح شفرات العلاقات والدوال.</p>
       <div class="stats">
         <div><strong id="correctCount">0</strong><span>إجابة صحيحة</span></div>
         <div><strong id="accuracy">0%</strong><span>الدقة</span></div>
@@ -66,7 +78,7 @@
   <div class="end-modal" id="endModal" hidden>
     <div class="end-card">
       <div class="trophy" aria-hidden="true">★</div>
-      <h2 id="endTitle">مهمة مكتملة!</h2>
+      <h2 id="endTitle">اكتملت المهمة!</h2>
       <p id="endText"></p>
       <div class="end-actions">
         <button id="chooseUnit" class="secondary">اختيار وحدة أخرى</button>

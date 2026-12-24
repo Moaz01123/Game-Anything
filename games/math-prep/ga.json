@@ -1,7 +1,7 @@
 {
   "id": "math-prep",
-  "title": "مراجعة الرياضيات الشاملة",
-  "titleAr": "مراجعة الرياضيات الشاملة",
+  "title": "رحلة إنقاذ محطة المعرفة",
+  "titleAr": "رحلة إنقاذ محطة المعرفة",
   "contributors": [
     {
       "name": "Moaz01123"
@@ -16,10 +16,10 @@
   "cover": "game/assets/cover.png",
   "domain": "Grade 3 preparatory mathematics",
   "domainAr": "رياضيات الصف الثالث الإعدادي",
-  "tagline": "مراجعة شاملة لوحدات الجبر والإحصاء والهندسة وحساب المثلثات للترم الأول، عبر تحديات قصيرة مع تلميحات فورية.",
+  "tagline": "مغامرة رياضيات للترم الأول: أصلح خريطة العلاقات، وحل شفرات الإحصاء، وابنِ الجسر، ووجّه سفينة الإنقاذ بحساب المثلثات.",
   "genre": {
-    "ar": "لعبة تحديات رياضية",
-    "en": "Math challenge"
+    "ar": "مغامرة فضائية تعليمية",
+    "en": "Educational space adventure"
   },
   "minutes": 8,
   "engine": "2d",
@@ -27,7 +27,7 @@
   "version": "1.0.0",
   "viewport": {
     "width": 1280,
-    "height": 720
+    "height": 800
   },
   "platforms": ["desktop", "phone"],
   "orientation": "any",
@@ -40,22 +40,22 @@
     "mode": "open",
     "steps": [
       {
-        "click": "#answers button:first-child",
+        "click": "#answers button:nth-child(2)",
         "expect": "سلسلة صحيحة: 1"
       },
       {
         "click": "#next",
-        "expect": "السؤال 2 من 9"
+        "expect": "التحدي 2 من 9"
       },
       {
         "click": "#units button:nth-child(2)",
         "expect": "الوسط الحسابي"
       },
       {
-        "click": "#answers button:first-child",
+        "click": "#answers button:nth-child(2)",
         "expect": "سلسلة صحيحة: 1"
       }
     ]
   },
-  "knowledgeGoal": "Practice core Grade 3 preparatory mathematics topics: algebra, equations, statistics, probability, trigonometry, and geometry."
+  "knowledgeGoal": "Apply Grade 3 preparatory mathematics from the first-term relations and functions, statistics, similarity and geometry, and trigonometry units to complete a sequence of repair missions."
 }
