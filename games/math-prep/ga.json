@@ -1,0 +1,61 @@
+{
+  "id": "math-prep",
+  "title": "مراجعة الرياضيات الشاملة",
+  "titleAr": "مراجعة الرياضيات الشاملة",
+  "contributors": [
+    {
+      "name": "Moaz01123"
+    }
+  ],
+  "license": {
+    "code": "MIT",
+    "file": "LICENSE"
+  },
+  "contentRating": "everyone",
+  "original": true,
+  "cover": "game/assets/cover.png",
+  "domain": "Grade 3 preparatory mathematics",
+  "domainAr": "رياضيات الصف الثالث الإعدادي",
+  "tagline": "مراجعة شاملة لوحدات الجبر والإحصاء والهندسة وحساب المثلثات للترم الأول، عبر تحديات قصيرة مع تلميحات فورية.",
+  "genre": {
+    "ar": "لعبة تحديات رياضية",
+    "en": "Math challenge"
+  },
+  "minutes": 8,
+  "engine": "2d",
+  "entry": "game/index.html",
+  "version": "1.0.0",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "platforms": ["desktop", "phone"],
+  "orientation": "any",
+  "i18n": {
+    "locales": ["ar"],
+    "default": "ar",
+    "dir": "game/i18n"
+  },
+  "play": {
+    "mode": "open",
+    "steps": [
+      {
+        "click": "#answers button:first-child",
+        "expect": "سلسلة صحيحة: 1"
+      },
+      {
+        "click": "#next",
+        "expect": "السؤال 2 من 9"
+      },
+      {
+        "click": "#units button:nth-child(2)",
+        "expect": "الوسط الحسابي"
+      },
+      {
+        "click": "#answers button:first-child",
+        "expect": "سلسلة صحيحة: 1"
+      }
+    ]
+  },
+  "knowledgeGoal": "Practice core Grade 3 preparatory mathematics topics: algebra, equations, statistics, probability, trigonometry, and geometry."
+}

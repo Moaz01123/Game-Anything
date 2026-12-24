@@ -1,0 +1,14 @@
+{
+  "assets": [
+    {
+      "path": "cover.png",
+      "kind": "ui",
+      "source": {
+        "kind": "code",
+        "author": "Moaz01123",
+        "license": "MIT",
+        "tool": "Playwright screenshot"
+      }
+    }
+  ]
+}
